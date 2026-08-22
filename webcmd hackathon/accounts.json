@@ -1,0 +1,342 @@
+[
+  {
+    "id": "1",
+    "company": "nse_alerts",
+    "email": "nse_alerts@nse.co.in",
+    "subject": "Funds/Securities Balance - Dear Investor, With reference to NSE circulars NSE/INSP/46704 dated December 17, 2020, and NSE/INSP/55039 dated December 28, 2022, Trading members are required to upload clients' securities balanceAttachment:5070259693_90187.pdf",
+    "receivedAt": "",
+    "messageTimestamp": "5070259693_90187.pdf",
+    "accountAgeScore": 27,
+    "privacyLevelScore": 22,
+    "lastUsedScore": 80,
+    "averageScore": 43,
+    "accountAgeReason": "nse_alerts appears inactive and was created over 4 years ago (-30 pts).",
+    "privacyLevelReason": "nse_alerts has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "nse_alerts had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "nse_alerts appears inactive and was created over 4 years ago (-30 pts).",
+      "privacyLevel": "nse_alerts has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "nse_alerts had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "2",
+    "company": "Google",
+    "email": "no-reply@accounts.google.com",
+    "subject": "Security alert - A new sign-in on Windows thunderwolf01020@gmail.com We noticed a new sign-in to your Google Account on a Windows device. If this was you, you don't need to do anything. If not, we'll help youReview Activity",
+    "receivedAt": "",
+    "messageTimestamp": "Sat, Aug 22, 2026, 10:20 AM",
+    "accountAgeScore": 76,
+    "privacyLevelScore": 87,
+    "lastUsedScore": 76,
+    "averageScore": 80,
+    "accountAgeReason": "google was created recently (under 6 months old).",
+    "privacyLevelReason": "google has high-tier privacy compliance (SOC2/GDPR verified signals).",
+    "lastUsedReason": "google had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "google was created recently (under 6 months old).",
+      "privacyLevel": "google has high-tier privacy compliance (SOC2/GDPR verified signals).",
+      "lastUsed": "google had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "3",
+    "company": "The Google Workspac.",
+    "email": "workspace-noreply@google.com",
+    "subject": "You now have exclusive access to AI features - Get started with Gemini ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏ ͏ ‍͏",
+    "receivedAt": "",
+    "messageTimestamp": "Thu, Aug 20, 2026, 7:44 AM",
+    "accountAgeScore": 76,
+    "privacyLevelScore": 85,
+    "lastUsedScore": 76,
+    "averageScore": 79,
+    "accountAgeReason": "the google workspac. was created recently (under 6 months old).",
+    "privacyLevelReason": "the google workspac. has high-tier privacy compliance (SOC2/GDPR verified signals).",
+    "lastUsedReason": "the google workspac. had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "the google workspac. was created recently (under 6 months old).",
+      "privacyLevel": "the google workspac. has high-tier privacy compliance (SOC2/GDPR verified signals).",
+      "lastUsed": "the google workspac. had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "6",
+    "company": "Spotify",
+    "email": "no-reply@spotify.com",
+    "subject": "Give a friend 3 months of Premium Standard for ₹69 - They can transfer playlists from any app to Spotify. They bring the playlists. You bring the invite with 3 months of Premium Standard for ₹69 You love Premium, now share it with a friend. Share yourUnsubscribe",
+    "receivedAt": "",
+    "messageTimestamp": "Fri, Aug 14, 2026, 11:14 PM",
+    "accountAgeScore": 76,
+    "privacyLevelScore": 83,
+    "lastUsedScore": 80,
+    "averageScore": 80,
+    "accountAgeReason": "spotify was created recently (under 6 months old).",
+    "privacyLevelReason": "spotify has high-tier privacy compliance (SOC2/GDPR verified signals).",
+    "lastUsedReason": "spotify had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "spotify was created recently (under 6 months old).",
+      "privacyLevel": "spotify has high-tier privacy compliance (SOC2/GDPR verified signals).",
+      "lastUsed": "spotify had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "7",
+    "company": "ChatGPT",
+    "email": "noreply@email.openai.com",
+    "subject": "Match a style from a photo - Share a photo of an outfit to find similar pieces. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌Unsubscribe",
+    "receivedAt": "",
+    "messageTimestamp": "Fri, Aug 14, 2026, 6:49 AM",
+    "accountAgeScore": 95,
+    "privacyLevelScore": 38,
+    "lastUsedScore": 72,
+    "averageScore": 68,
+    "accountAgeReason": "chatgpt was created recently (under 6 months old).",
+    "privacyLevelReason": "chatgpt has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "chatgpt shows occasional activity, but not in the most recent window.",
+    "scoreReasons": {
+      "accountAge": "chatgpt was created recently (under 6 months old).",
+      "privacyLevel": "chatgpt has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "chatgpt shows occasional activity, but not in the most recent window."
+    }
+  },
+  {
+    "id": "10",
+    "company": "BSE ALERTS",
+    "email": "info@bseindia.in",
+    "subject": "Funds / Securities Balance - Dear Investor, With reference to BSE notices 20210922-64 dated September 22, 2021 and 20211022-44 dated October 22, 2021, Stock Brokers are required to upload segregation and monitoring of collateralUnsubscribeAttachment:5070259693.pdf",
+    "receivedAt": "",
+    "messageTimestamp": "5070259693.pdf",
+    "accountAgeScore": 81,
+    "privacyLevelScore": 40,
+    "lastUsedScore": 52,
+    "averageScore": 58,
+    "accountAgeReason": "bse alerts was created recently (under 6 months old).",
+    "privacyLevelReason": "bse alerts has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "bse alerts shows occasional activity, but not in the most recent window.",
+    "scoreReasons": {
+      "accountAge": "bse alerts was created recently (under 6 months old).",
+      "privacyLevel": "bse alerts has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "bse alerts shows occasional activity, but not in the most recent window."
+    }
+  },
+  {
+    "id": "11",
+    "company": "Groww Digest",
+    "email": "noreply@daily.digest.groww.in",
+    "subject": "Knowing when to ignore rules - All you need to know about the day ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌Unsubscribe",
+    "receivedAt": "",
+    "messageTimestamp": "Sun, Aug 9, 2026, 2:10 PM",
+    "accountAgeScore": 27,
+    "privacyLevelScore": 35,
+    "lastUsedScore": 20,
+    "averageScore": 27,
+    "accountAgeReason": "groww digest appears inactive and was created over 4 years ago (-30 pts).",
+    "privacyLevelReason": "groww digest has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "groww digest shows no login activity in over 24 months (-35 pts).",
+    "scoreReasons": {
+      "accountAge": "groww digest appears inactive and was created over 4 years ago (-30 pts).",
+      "privacyLevel": "groww digest has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "groww digest shows no login activity in over 24 months (-35 pts)."
+    }
+  },
+  {
+    "id": "12",
+    "company": "Internshala Jobs",
+    "email": "student@mail.internshala.com",
+    "subject": "Update: Your seat is confirmed - Webinar goes live on 22nd July, 5 PM ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏ ﻿ ͏Unsubscribe",
+    "receivedAt": "",
+    "messageTimestamp": "Sat, Aug 8, 2026, 7:33 PM",
+    "accountAgeScore": 39,
+    "privacyLevelScore": 28,
+    "lastUsedScore": 48,
+    "averageScore": 38,
+    "accountAgeReason": "internshala jobs appears inactive and was created over 4 years ago (-30 pts).",
+    "privacyLevelReason": "internshala jobs has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "internshala jobs shows no login activity in over 24 months (-35 pts).",
+    "scoreReasons": {
+      "accountAge": "internshala jobs appears inactive and was created over 4 years ago (-30 pts).",
+      "privacyLevel": "internshala jobs has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "internshala jobs shows no login activity in over 24 months (-35 pts)."
+    }
+  },
+  {
+    "id": "22",
+    "company": "Gleeden",
+    "email": "balance@mg.gleeden.com",
+    "subject": "Credits have been added to your account - Gleeden.com Hello Kevin_2007, Good news! We have added 30 credits to your account. You only have 48 hours to redeem them, so hurry up! Get your free credits! How to unlock your free credits? Log intoUnsubscribe",
+    "receivedAt": "",
+    "messageTimestamp": "Sun, Jul 26, 2026, 5:12 PM",
+    "accountAgeScore": 51,
+    "privacyLevelScore": 39,
+    "lastUsedScore": 18,
+    "averageScore": 36,
+    "accountAgeReason": "gleeden has a mid-life profile based on its creation signals.",
+    "privacyLevelReason": "gleeden has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "gleeden shows no login activity in over 24 months (-35 pts).",
+    "scoreReasons": {
+      "accountAge": "gleeden has a mid-life profile based on its creation signals.",
+      "privacyLevel": "gleeden has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "gleeden shows no login activity in over 24 months (-35 pts)."
+    }
+  },
+  {
+    "id": "30",
+    "company": "Discord",
+    "email": "noreply@discord.com",
+    "subject": "chagganthegreatx sent you a message - You have 5+ new messages @CHAGGAN THE GREAT View messages #𝐬𝐩𝐞𝐜𝐢𝐚𝐥-𝐟𝐫𝐞𝐞-𝐝𝐫𝐨𝐩𝐬 (Midnight Syndicate ) View messages #cucumber (Midnight Syndicate ) View messages #desi-stuff (ASHLXXL KENDRA) View",
+    "receivedAt": "",
+    "messageTimestamp": "Wed, Jul 15, 2026, 2:22 PM",
+    "accountAgeScore": 76,
+    "privacyLevelScore": 84,
+    "lastUsedScore": 81,
+    "averageScore": 80,
+    "accountAgeReason": "discord was created recently (under 6 months old).",
+    "privacyLevelReason": "discord has high-tier privacy compliance (SOC2/GDPR verified signals).",
+    "lastUsedReason": "discord had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "discord was created recently (under 6 months old).",
+      "privacyLevel": "discord has high-tier privacy compliance (SOC2/GDPR verified signals).",
+      "lastUsed": "discord had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "43",
+    "company": "Xoxoday",
+    "email": "notifications@xoxoday.com",
+    "subject": "Your cashout order 39757927 is credited successfully - Your cashout order 39757927 is credited successfully. Hi Kevin Shibu, We are happy to inform you that your cashout order is credited successfully. Order ID: 39757927 | Placed on: Jun 26, 2026 Cashout",
+    "receivedAt": "",
+    "messageTimestamp": "Fri, Jun 26, 2026, 12:01 PM",
+    "accountAgeScore": 69,
+    "privacyLevelScore": 26,
+    "lastUsedScore": 62,
+    "averageScore": 52,
+    "accountAgeReason": "xoxoday has a mid-life profile based on its creation signals.",
+    "privacyLevelReason": "xoxoday has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "xoxoday shows occasional activity, but not in the most recent window.",
+    "scoreReasons": {
+      "accountAge": "xoxoday has a mid-life profile based on its creation signals.",
+      "privacyLevel": "xoxoday has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "xoxoday shows occasional activity, but not in the most recent window."
+    }
+  },
+  {
+    "id": "demo-service-1",
+    "company": "Demo Streaming",
+    "email": "demo-1@example.test",
+    "subject": "Welcome to Demo Streaming",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2026-03-05T07:14:00.176Z",
+    "lastUsedAt": "2026-08-13T07:14:00.176Z",
+    "url": "http://localhost:3000/demo/service-1",
+    "demo": true,
+    "accountAgeScore": 87,
+    "privacyLevelScore": 44,
+    "lastUsedScore": 89,
+    "averageScore": 73,
+    "accountAgeReason": "demo streaming was created recently (under 6 months old).",
+    "privacyLevelReason": "demo streaming has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "demo streaming had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo streaming was created recently (under 6 months old).",
+      "privacyLevel": "demo streaming has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "demo streaming had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "demo-service-2",
+    "company": "Demo Social",
+    "email": "demo-2@example.test",
+    "subject": "Welcome to Demo Social",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2025-10-16T07:14:00.176Z",
+    "lastUsedAt": "2026-08-04T07:14:00.176Z",
+    "url": "http://localhost:3000/demo/service-2",
+    "demo": true,
+    "accountAgeScore": 79,
+    "privacyLevelScore": 33,
+    "lastUsedScore": 90,
+    "averageScore": 67,
+    "accountAgeReason": "demo social was created recently (under 6 months old).",
+    "privacyLevelReason": "demo social has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "demo social had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo social was created recently (under 6 months old).",
+      "privacyLevel": "demo social has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "demo social had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "demo-service-3",
+    "company": "Demo Shopping",
+    "email": "demo-3@example.test",
+    "subject": "Welcome to Demo Shopping",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2025-05-29T07:14:00.176Z",
+    "lastUsedAt": "2026-07-26T07:14:00.176Z",
+    "url": "http://localhost:3000/demo/service-3",
+    "demo": true,
+    "accountAgeScore": 53,
+    "privacyLevelScore": 40,
+    "lastUsedScore": 89,
+    "averageScore": 61,
+    "accountAgeReason": "demo shopping has a mid-life profile based on its creation signals.",
+    "privacyLevelReason": "demo shopping has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "demo shopping had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo shopping has a mid-life profile based on its creation signals.",
+      "privacyLevel": "demo shopping has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "demo shopping had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "demo-service-4",
+    "company": "Demo Gaming",
+    "email": "demo-4@example.test",
+    "subject": "Welcome to Demo Gaming",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2025-01-09T07:14:00.176Z",
+    "lastUsedAt": "2026-07-17T07:14:00.176Z",
+    "url": "http://localhost:3000/demo/service-4",
+    "demo": true,
+    "accountAgeScore": 46,
+    "privacyLevelScore": 44,
+    "lastUsedScore": 79,
+    "averageScore": 56,
+    "accountAgeReason": "demo gaming appears inactive and was created over 4 years ago (-30 pts).",
+    "privacyLevelReason": "demo gaming has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "demo gaming had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo gaming appears inactive and was created over 4 years ago (-30 pts).",
+      "privacyLevel": "demo gaming has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "demo gaming had active login signals within the last 14 days (+35 pts)."
+    }
+  },
+  {
+    "id": "demo-service-5",
+    "company": "Demo Cloud",
+    "email": "demo-5@example.test",
+    "subject": "Welcome to Demo Cloud",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2024-08-22T07:14:00.176Z",
+    "lastUsedAt": "2026-07-08T07:14:00.176Z",
+    "url": "http://localhost:3000/demo/service-5",
+    "demo": true,
+    "accountAgeScore": 76,
+    "privacyLevelScore": 86,
+    "lastUsedScore": 79,
+    "averageScore": 80,
+    "accountAgeReason": "demo cloud was created recently (under 6 months old).",
+    "privacyLevelReason": "demo cloud has high-tier privacy compliance (SOC2/GDPR verified signals).",
+    "lastUsedReason": "demo cloud had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo cloud was created recently (under 6 months old).",
+      "privacyLevel": "demo cloud has high-tier privacy compliance (SOC2/GDPR verified signals).",
+      "lastUsed": "demo cloud had active login signals within the last 14 days (+35 pts)."
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "demo-service-3",
+    "company": "Demo Shopping",
+    "email": "demo-3@example.test",
+    "subject": "Welcome to Demo Shopping",
+    "receivedAt": "Demo",
+    "preview": "Local demo account",
+    "createdAt": "2025-05-29T06:35:41.564Z",
+    "lastUsedAt": "2026-07-26T06:35:41.564Z",
+    "url": "http://localhost:3000/demo/service-3",
+    "demo": true,
+    "accountAgeScore": 53,
+    "privacyLevelScore": 40,
+    "lastUsedScore": 89,
+    "averageScore": 61,
+    "accountAgeReason": "demo shopping has a mid-life profile based on its creation signals.",
+    "privacyLevelReason": "demo shopping has known data exposure history or weak privacy controls (-25 pts).",
+    "lastUsedReason": "demo shopping had active login signals within the last 14 days (+35 pts).",
+    "scoreReasons": {
+      "accountAge": "demo shopping has a mid-life profile based on its creation signals.",
+      "privacyLevel": "demo shopping has known data exposure history or weak privacy controls (-25 pts).",
+      "lastUsed": "demo shopping had active login signals within the last 14 days (+35 pts)."
+    }
+  }
+]

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inbox Account Console</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root { --ink:#1d2521; --muted:#718078; --paper:#f5f7f0; --card:#fffef9; --line:#dce4d8; --lime:#c8ec58; --coral:#ff765f; --green:#237558; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:radial-gradient(circle at 90% 0%, #e1efc3 0, transparent 35%), var(--paper); font-family:'Space Grotesk', sans-serif; }
+    main { max-width:1120px; margin:auto; padding:48px 24px 72px; }
+    header { display:flex; justify-content:space-between; gap:28px; align-items:flex-end; border-bottom:1px solid var(--line); padding-bottom:30px; }
+    .kicker, .meta { color:var(--green); font:500 12px 'DM Mono', monospace; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { max-width:650px; margin:12px 0 0; font-size:clamp(2.3rem, 6vw, 5rem); line-height:.95; letter-spacing:-.06em; }
+    .intro { color:var(--muted); max-width:370px; line-height:1.55; }
+    button { border:0; cursor:pointer; font:600 15px 'Space Grotesk'; transition:transform .2s, box-shadow .2s; }
+    button:hover { transform:translateY(-2px); }
+    .scan { background:var(--ink); color:white; padding:15px 20px; border-radius:3px; box-shadow:5px 5px 0 var(--lime); white-space:nowrap; }
+    .toolbar { display:flex; justify-content:space-between; align-items:center; margin:34px 0 20px; gap:16px; }
+    .action-buttons { display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin-bottom:24px; padding:0 6px 6px 0; }
+    .status { display:flex; gap:10px; align-items:center; color:var(--muted); font:500 13px 'DM Mono', monospace; }
+    .dot { width:9px; height:9px; border-radius:50%; background:var(--muted); } .dot.live { background:var(--green); box-shadow:0 0 0 5px #d5eddf; }
+    .delete { background:var(--coral); color:#321c18; padding:13px 17px; border-radius:3px; display:none; }
+    .delete.visible { display:block; }
+    #accounts { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:14px; }
+    .empty { grid-column:1/-1; padding:70px 20px; text-align:center; border:1px dashed #bdcbbd; color:var(--muted); }
+    .account { background:var(--card); border:1px solid var(--line); padding:20px; min-height:190px; display:flex; flex-direction:column; gap:18px; animation:rise .45s both; }
+    .account.high-risk { border:2px solid #c62828; background:#ffebee; color:#7f1d1d; box-shadow:4px 4px 0 #f2c7c2; }
+    .account.moderate-risk { border:2px solid #b28704; background:#fffde7; color:#6b4f00; box-shadow:4px 4px 0 #f3e2a4; }
+    .account.low-risk { border:2px solid #2e7d32; background:#e8f5e9; color:#1b5e20; box-shadow:4px 4px 0 #c7e9d7; }
+    .account.high-risk .email,.account.high-risk .time,.account.moderate-risk .email,.account.moderate-risk .time,.account.low-risk .email,.account.low-risk .time { color:inherit; opacity:.75; }
+    .account-top { display:flex; justify-content:space-between; gap:12px; } .account input { accent-color:var(--green); width:18px; height:18px; }
+    .avatar { width:40px; height:40px; display:grid; place-items:center; background:var(--lime); border-radius:50%; font-weight:700; }
+    h2 { font-size:18px; margin:0 0 4px; } .email { color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+    .subject { margin:auto 0 0; line-height:1.4; } .time { color:var(--muted); font:12px 'DM Mono', monospace; }
+    .scores { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; border-top:1px solid var(--line); padding-top:14px; }
+    .score { color:var(--muted); font:11px 'DM Mono', monospace; line-height:1.25; } .score strong { display:block; color:var(--ink); font:600 18px 'Space Grotesk'; }
+    .average { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); padding-top:12px; font:500 12px 'DM Mono', monospace; text-transform:uppercase; }
+    .average strong { font:700 22px 'Space Grotesk'; }
+    .metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:30px 0 18px; }
+    .metric { background:rgba(255,254,249,.72); border:1px solid var(--line); padding:15px 17px; } .metric strong { display:block; font-size:28px; margin-top:5px; }
+    .controls { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-bottom:20px; flex-wrap:wrap; }
+    .pills { display:flex; gap:7px; flex-wrap:wrap; } .pill { padding:9px 12px; background:transparent; border:1px solid var(--line); color:var(--ink); font-size:13px; } .pill.active { background:var(--ink); color:#fff; }
+    select { padding:9px 12px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:500 13px 'Space Grotesk'; }
+    .bulk { background:var(--lime); color:var(--ink); padding:10px 13px; font-size:13px; box-shadow:4px 4px 0 #a8c83e; }
+    .select-high { display:none; }
+    .select-high.visible { display:block; }
+    .drawer { position:fixed; inset:0; display:none; justify-content:flex-end; background:rgba(29,37,33,.35); z-index:5; } .drawer.open { display:flex; }
+    .drawer-panel { width:min(430px,100%); background:var(--paper); padding:30px; overflow:auto; } .drawer-close { float:right; background:transparent; font-size:24px; } .drawer h2 { margin-top:38px; font-size:28px; }
+    .reason { border-top:1px solid var(--line); padding:16px 0; } .reason strong { display:block; margin-bottom:5px; } .reason-score { font:700 24px 'Space Grotesk'; margin-bottom:7px; }
+    .progress { margin-top:24px; display:none; } .progress.show { display:block; } .bar { height:8px; background:#e1e8dd; margin-top:9px; } .bar span { display:block; height:100%; background:var(--green); transition:width .3s; }
+    @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+    @media (max-width:700px) { main { padding:28px 16px 50px; } header { display:block; } .intro { margin-top:22px; } .toolbar { align-items:flex-start; flex-direction:column; } .action-buttons { width:100%; } .action-buttons button { flex:1 1 150px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><div><div class="kicker">Inbox / Data Daddy</div><h1>Find the accounts hiding in your inbox.</h1></div><div class="intro">Search Gmail for welcome messages, review the services you recognize, and collect official account deletion links. Five local demo accounts are ready for the presentation flow.</div></header>
+    <section class="toolbar"><div class="status"><span class="dot" id="dot"></span><span id="status">Ready to scan</span></div><div class="action-buttons"><button class="scan" id="scan">Scan Inbox</button><button class="bulk select-high" id="selectHigh">Select All High Risk</button><button class="delete" id="delete">Delete Selected Accounts</button></div></section>
+    <section class="metrics"><div class="metric"><span class="meta">Total accounts</span><strong id="totalMetric">0</strong></div><div class="metric"><span class="meta">High risk</span><strong id="riskMetric">0</strong></div><div class="metric"><span class="meta">Reclaimed risk</span><strong id="reclaimedMetric">0 pts</strong></div></section>
+    <section class="controls"><div class="pills"><button class="pill active" data-filter="all">All</button><button class="pill" data-filter="high">High Risk</button><button class="pill" data-filter="moderate">Moderate</button><button class="pill" data-filter="safe">Safe</button></div><select id="sort" aria-label="Sort accounts"><option value="lowest">Lowest Score First</option><option value="highest">Highest Score First</option><option value="alpha">Alphabetical</option></select></section>
+    <div id="accounts"><div class="empty">Your scan results will appear here.</div></div>
+    <div class="progress" id="progress"><div class="meta" id="progressText">Preparing deletion search...</div><div class="bar"><span id="progressBar" style="width:0%"></span></div></div>
+  </main>
+  <aside class="drawer" id="drawer"><div class="drawer-panel"><button class="drawer-close" id="closeDrawer" aria-label="Close score breakdown">&times;</button><div class="meta">Score breakdown</div><h2 id="drawerTitle"></h2><p id="drawerAverage"></p><div class="reason"><strong>Account age</strong><div class="reason-score" id="reasonAgeScore"></div><span id="reasonAge"></span></div><div class="reason"><strong>Privacy level</strong><div class="reason-score" id="reasonPrivacyScore"></div><span id="reasonPrivacy"></span></div><div class="reason"><strong>Last used</strong><div class="reason-score" id="reasonUsedScore"></div><span id="reasonUsed"></span></div></div></aside>
+  <script>
+    const accounts = document.querySelector('#accounts'); const scan = document.querySelector('#scan'); const remove = document.querySelector('#delete'); const status = document.querySelector('#status'); const dot = document.querySelector('#dot');
+    let activeFilter = 'all'; let activeSort = 'lowest';
+    let render = function (items) { accountsData = items; const filtered = items.filter((a) => { const score = Number(a.averageScore); return activeFilter === 'all' || (activeFilter === 'high' && score < 50) || (activeFilter === 'moderate' && score >= 50 && score <= 75) || (activeFilter === 'safe' && score > 75); }).sort((a, b) => activeSort === 'alpha' ? String(a.company).localeCompare(String(b.company)) : activeSort === 'highest' ? b.averageScore - a.averageScore : a.averageScore - b.averageScore); document.querySelector('#totalMetric').textContent = items.length; document.querySelector('#riskMetric').textContent = items.filter((a) => a.averageScore < 50).length; accounts.innerHTML = filtered.length ? filtered.map((a, i) => { const score = Number(a.averageScore); const company = String(a.company || 'Unknown service').trim(); const riskClass = score < 50 ? 'high-risk' : score <= 75 ? 'moderate-risk' : 'low-risk'; return `<label class="account ${riskClass}" data-id="${a.id}" style="animation-delay:${i * 35}ms"><div class="account-top"><div class="avatar">${company[0].toUpperCase()}</div><input type="checkbox" data-id="${a.id}" aria-label="Select ${escapeHtml(company)}"></div><div><h2>${escapeHtml(company)}</h2><div class="email">${escapeHtml(a.email || 'No sender found')}</div></div><div class="subject">${escapeHtml(a.subject || 'Welcome message')}</div><div class="time">${escapeHtml(a.receivedAt || '')}</div><div class="scores"><div class="score">Account age<strong>${a.accountAgeScore}</strong></div><div class="score">Privacy level<strong>${a.privacyLevelScore}</strong></div><div class="score">Last used<strong>${a.lastUsedScore}</strong></div></div><div class="average"><span>Average score</span><strong>${score}</strong></div></label>`; }).join('') : '<div class="empty">No accounts match this filter.</div>'; remove.classList.toggle('visible', items.length > 0); }
+    function escapeHtml(value) { return String(value).replace(/[&<>'"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])); }
+    scan.onclick = async () => { scan.disabled = true; status.textContent = 'Opening Gmail and searching...'; dot.classList.add('live'); try { const response = await fetch('/api/scan'); const data = await response.json(); if (!response.ok) throw new Error(data.error || 'Scan failed'); const deletedAccounts = JSON.parse(response.headers.get('X-Deleted-Accounts') || '[]'); const reclaimedRisk = deletedAccounts.reduce((total, account) => total + (100 - Number(account.averageScore || 0)), 0); document.querySelector('#reclaimedMetric').textContent = `${reclaimedRisk} pts`; render(data); document.querySelector('#selectHigh').classList.add('visible'); remove.classList.add('visible'); status.textContent = `${data.length} account${data.length === 1 ? '' : 's'} found`; } catch (error) { status.textContent = error.message; } finally { scan.disabled = false; } };
+    document.querySelectorAll('.pill').forEach((pill) => pill.onclick = () => { activeFilter = pill.dataset.filter; document.querySelectorAll('.pill').forEach((item) => item.classList.toggle('active', item === pill)); render(accountsData); });
+    document.querySelector('#sort').onchange = (event) => { activeSort = event.target.value; render(accountsData); };
+    document.querySelector('#selectHigh').onclick = () => document.querySelectorAll('#accounts .account').forEach((card) => { if (card.classList.contains('high-risk')) card.querySelector('input').checked = true; });
+    accounts.addEventListener('click', (event) => { if (event.target.matches('input')) return; const card = event.target.closest('.account'); if (!card) return; const account = accountsData.find((item) => String(item.id) === card.dataset.id); if (!account) return; document.querySelector('#drawerTitle').textContent = account.company; document.querySelector('#drawerAverage').textContent = `Average score: ${account.averageScore}`; document.querySelector('#reasonAgeScore').textContent = account.accountAgeScore; document.querySelector('#reasonPrivacyScore').textContent = account.privacyLevelScore; document.querySelector('#reasonUsedScore').textContent = account.lastUsedScore; document.querySelector('#reasonAge').textContent = account.accountAgeReason || account.scoreReasons?.accountAge || 'Derived from account age signals.'; document.querySelector('#reasonPrivacy').textContent = account.privacyLevelReason || account.scoreReasons?.privacyLevel || 'Derived from provider privacy signals.'; document.querySelector('#reasonUsed').textContent = account.lastUsedReason || account.scoreReasons?.lastUsed || 'Derived from activity signals.'; document.querySelector('#drawer').classList.add('open'); });
+    document.querySelector('#closeDrawer').onclick = () => document.querySelector('#drawer').classList.remove('open'); document.querySelector('#drawer').onclick = (event) => { if (event.target.id === 'drawer') event.currentTarget.classList.remove('open'); };
+    remove.onclick = async () => { const selected = [...document.querySelectorAll('input:checked')].map((input) => accountsData.find((a) => String(a.id) === input.dataset.id)); if (!selected.length) return; remove.disabled = true; document.querySelector('#progress').classList.add('show'); try { const response = await fetch('/api/delete', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({targets:selected}) }); const job = await response.json(); if (!response.ok) throw new Error(job.error); await watchJob(job.id); } catch (error) { document.querySelector('#progressText').textContent = error.message; } finally { remove.disabled = false; } };
+    let accountsData = [];
+    async function watchJob(id) { const text = document.querySelector('#progressText'); const bar = document.querySelector('#progressBar'); while (true) { const job = await (await fetch(`/api/delete/${id}`)).json(); const percent = job.total ? Math.round(job.completed / job.total * 100) : 100; bar.style.width = `${percent}%`; text.textContent = job.status === 'complete' ? `Finished searching ${job.total} account${job.total === 1 ? '' : 's'}.` : `${job.currentCompany || 'Preparing'}: ${job.currentAction} (${job.completed} / ${job.total})`; if (job.status === 'complete' || job.status === 'failed') break; await new Promise((resolve) => setTimeout(resolve, 1000)); } }
+  </script>
+</body>
+</html>
